@@ -1,0 +1,431 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover Tanzania</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f6f8fb;
+color:#333;
+line-height:1.8;
+}
+
+/* Navigation */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.75);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD54F;
+}
+
+/* Hero */
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),
+url("YOUR_IMAGE_HERE.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+}
+
+.hero a{
+display:inline-block;
+margin-top:30px;
+padding:15px 40px;
+background:#FFD54F;
+color:#222;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+}
+
+/* Sections */
+
+section{
+padding:90px 8%;
+}
+
+.title{
+font-size:40px;
+text-align:center;
+margin-bottom:45px;
+color:#0B6E4F;
+}
+
+/* About */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+height:400px;
+object-fit:cover;
+}
+
+.about p{
+font-size:18px;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+margin-bottom:10px;
+color:#0B6E4F;
+}
+
+/* Footer */
+
+footer{
+background:#0B6E4F;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<h2>Tanzania</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#population">Population</a></li>
+<li><a href="#food">Food</a></li>
+<li><a href="#culture">Culture</a></li>
+<li><a href="#tourism">Tourism</a></li>
+</ul>
+
+</nav>
+
+<header>
+
+<div class="hero">
+
+<h1>Discover Tanzania</h1>
+
+<p>Experience breathtaking wildlife, Mount Kilimanjaro, rich cultures, beautiful islands, and unforgettable adventures.</p>
+
+<a href="#about">Explore Now</a>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<h2 class="title">About Tanzania</h2>
+
+<div class="about">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="About Tanzania">
+
+<div>
+
+<p>
+Tanzania is a country in East Africa known for its stunning landscapes, incredible wildlife, and rich cultural diversity. It is home to Mount Kilimanjaro, Africa's highest mountain, the Serengeti National Park, and the beautiful island of Zanzibar. Tanzania is one of Africa's most popular travel destinations because of its natural beauty and warm hospitality.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="population">
+
+<h2 class="title">Population & Growth</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Population">
+
+<div class="card-content">
+
+<h3>Population</h3>
+
+<p>Tanzania has a population of over 70 million people and continues to grow steadily.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Growth">
+
+<div class="card-content">
+
+<h3>Economic Growth</h3>
+
+<p>Agriculture, tourism, mining, and trade play important roles in Tanzania's growing economy.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="food">
+
+<h2 class="title">Traditional Food</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Ugali">
+
+<div class="card-content">
+
+<h3>Ugali</h3>
+
+<p>Ugali is Tanzania's most popular staple food and is served with vegetables, meat, or fish.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Pilau">
+
+<div class="card-content">
+
+<h3>Pilau</h3>
+
+<p>Pilau is a delicious spiced rice dish enjoyed during festivals and celebrations.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="culture">
+
+<h2 class="title">Culture & Traditions</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Culture">
+
+<div class="card-content">
+
+<h3>Culture</h3>
+
+<p>Tanzania is home to more than 120 ethnic groups, each with unique languages, music, dances, and customs.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Traditions">
+
+<div class="card-content">
+
+<h3>Traditions</h3>
+
+<p>Traditional dances, storytelling, colorful clothing, and family values remain an important part of Tanzanian life.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tourism">
+
+<h2 class="title">Tourist Attractions</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Mount Kilimanjaro">
+
+<div class="card-content">
+
+<h3>Mount Kilimanjaro</h3>
+
+<p>The highest mountain in Africa and one of the world's most famous climbing destinations.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Serengeti">
+
+<div class="card-content">
+
+<h3>Serengeti National Park</h3>
+
+<p>Famous for the Great Migration and incredible wildlife, including lions, elephants, and giraffes.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="YOUR_IMAGE_HERE.jpg" alt="Zanzibar">
+
+<div class="card-content">
+
+<h3>Zanzibar</h3>
+
+<p>A tropical island known for its white sandy beaches, turquoise waters, and rich history.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Discover Tanzania</h3>
+
+<p>Educational Website Project | Designed with HTML & CSS</p>
+
+</footer>
+
+</body>
+</html>
+```
